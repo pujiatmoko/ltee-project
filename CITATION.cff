@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "LTEE Project"
+abstract: "A reproducible analysis project for LTEE variant calling"
+type: software
+authors:
+  - given-names: "Puji"
+    family-names: "Atmoko"
+    email: "sripujiutami@gmail.com"
+    orcid: "https://orcid.org/0009-0009-2196-4670"
+repository-code: "https://github.com/pujiatmoko/ltee-project"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-23"
